@@ -1,9 +1,6 @@
 # cecil help bot
 
 backend is on in the voyage-help-bot postgres in the v2 orchard
-local server port 3000 ran by pm2 and localtunnel
-`pm2 start lt --name "cecil-help-bot-3000" -- --port 3000`
-
 
 # Nephthys
 
